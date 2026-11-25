@@ -41,6 +41,14 @@ cpp(код)
 #include <vector>
 #include <string>
 #include <fstream>
+#include <limits>
+
+enum class Seatstatus {
+    Free,
+	Booked,
+	Sold
+};
+
 
 struct Client {
     std::string name
