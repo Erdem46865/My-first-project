@@ -52,8 +52,13 @@ public:
     Seat(int r = 0, int num = 0, double p = 0.0)
 	    : row(r), number(num), isOccupied(false), price(p) {}
 
-bool getStatus() const { return isOccupied; }
-double getPrice() const { return price; }
+	bool getStatus() const { return isOccupied; }
+	double getPrice() const { return price; }
+	void book() { isOccupied = true; }
+};
+
+class Passenger {
+public:
 
 
 Seat(int r, int num, double p) : row(r), number(num), ifOccupied(false), price(p) {}
