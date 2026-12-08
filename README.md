@@ -76,6 +76,11 @@ private:
 public:
     Ticket(int id, std::string flight, int r, int sNum, Passenger p, double pr)
 	    : ticketId(id), fkightNumber(flight), row(r), seatNumber(sNum), passenger(p), price(pr) {}
+
+	void printTicket() const {
+	    std::cout << "\n--- БИЛЕТ № " << ticketId << "---\n"
+		          << "Рейс: " << flightNumber << "\n"
+				  << "Пассажир: " << passenger.lastName << " " << passenger.firstName << "\n"
 		
 
 
