@@ -81,6 +81,11 @@ public:
 	    std::cout << "\n--- БИЛЕТ № " << ticketId << "---\n"
 		          << "Рейс: " << flightNumber << "\n"
 				  << "Пассажир: " << passenger.lastName << " " << passenger.firstName << "\n"
+				  << "Паспорт: " << passenger.passport << "\n"
+				  << "Место: Ряд " << row << ", Кресло " << seatNumber << "\n"
+				  << "Цена: " << price << " руб.\n";
+	}
+};
 		
 
 
