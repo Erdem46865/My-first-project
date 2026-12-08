@@ -62,6 +62,10 @@ public:
     std::string firstName;
 	std::string lastName;
 	std::string passport;
+};
+
+class Ticket {
+public:
 
 
 Seat(int r, int num, double p) : row(r), number(num), ifOccupied(false), price(p) {}
