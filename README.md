@@ -86,6 +86,14 @@ public:
 				  << "Цена: " << price << " руб.\n";
 	}
 };
+
+class Flight {
+private:
+    std::string flightNumber;
+	std::string destintation;
+	int rowsCount;
+	int seatsPerRow;
+	std::vector<std::vector<Seat>> seatingChart;
 		
 
 
