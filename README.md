@@ -144,6 +144,11 @@ public:
 		std::cout << "Успешно забронировано!\n";
 		newTicket.printTicket();
 		return true;
+	}
+};
+
+int main() {
+    setlocale(LC_ALL, "Russian");
 		
 		   
 		
