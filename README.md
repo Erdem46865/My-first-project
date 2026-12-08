@@ -174,6 +174,24 @@ int main() {
 			}
 		}
 		else if (choice == 2) {
+		    std::string fNum;
+			std::cout << "Номер рейса: ";
+			std::cin >> fNum;
+
+			for (const auto& flight : flights) {
+			    if (flight.getFlightNimber() == fNum) {
+				    flight.displayMap();
+				}
+			}
+		}
+		else if (choice == 3) {
+		    std::string fNum;
+			std::cout << "Номер рейса: ";
+			std::cin >> fNum;
+
+			for (auto& fkight : flights) {
+			    if (flight.getFlightNumber() == fNum) {
+				    flight.displayMap();
 				  
 		
 		   
