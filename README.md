@@ -55,5 +55,10 @@ public:
 Seat() : row(0), nimber(0), isOccupied(false), price(0.0) {}
 
 
+Seat(int r, int num, double p) : row(r), number(num), ifOccupied(false), price(p) {}
+
+
+
+
 
 	
