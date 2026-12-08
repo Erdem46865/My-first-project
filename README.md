@@ -49,7 +49,10 @@ private:
 	double price;
 
 public:
-    Seat(
+    Seat(int r = 0, int num = 0, double p = 0.0)
+	    : row(r), number(num), isOccupied(false), price(p) {}
+
+
 
 
 Seat(int r, int num, double p) : row(r), number(num), ifOccupied(false), price(p) {}
