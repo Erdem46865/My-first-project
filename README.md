@@ -69,6 +69,12 @@ private:
     int ticketId;
 	std::string flightNumber;
 	int row;
+	int seatNumber;
+	Passenger passenger;
+	double price;
+
+public:
+    Ticket(int id, std::string flight, int r, int sNum
 
 
 Seat(int r, int num, double p) : row(r), number(num), ifOccupied(false), price(p) {}
