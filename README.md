@@ -94,6 +94,14 @@ private:
 	int rowsCount;
 	int seatsPerRow;
 	std::vector<std::vector<Seat>> seatingChart;
+
+public:
+    Flight(std::string num, std::stringn dest, int r, int s)
+	     : flightNumber(num), destination(dest), rowsCount(r), seatsPerRow(s) {
+		 seatingChart.resize(rowsCount);
+		 for (int i = 0; i < rowsCount; ++i) {
+		     double currentPrice = (i < 2) ? 5000.0 : 2500.0;
+			 for (int j = 0; j < seatsPerRow; ++j) {
 		
 
 
