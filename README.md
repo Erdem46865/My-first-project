@@ -116,6 +116,16 @@ public:
 		    std::cout << " " << j << " ";
 		}
 		std::cout << "\n";
+
+		for (int i = 0; i < rowsCount; ++i) {
+		    std::cout << (i + 1) << " ";
+			for (int j = 0; j < seatsPerRow; ++j) {
+			    std::cout << (seatingChart[i][j].getStatus() ? "[X]" : "[.]");
+			}
+			std::cout << "\n";
+		}
+	}
+		
 		
 		
 
