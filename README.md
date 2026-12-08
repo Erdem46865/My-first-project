@@ -125,6 +125,11 @@ public:
 			std::cout << "\n";
 		}
 	}
+
+	bool bookSeat(int r, int sNum, Passenger p, int ticketId, std::vector<Ticket>& ticketBase) {
+	    if (r < 1 || r > rowsCount || sNum < 1 || sNum > seatsPerRow) {
+		   std::cout << "Такого места не существует!\n";
+		   
 		
 		
 		
