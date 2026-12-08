@@ -112,7 +112,10 @@ public:
 
 	void displayMap() const {
 	    std::cout << "\nСхема рейса " << flightNumber << " (" << destination << "):\n  ";
-		for (int
+		for (int j = 1; j <= seatsPerRow; ++j) {
+		    std::cout << " " << j << " ";
+		}
+		std::cout << "\n";
 		
 		
 
