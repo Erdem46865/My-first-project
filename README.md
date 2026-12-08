@@ -45,5 +45,10 @@ cpp(код)
 
 class Seat {
 private:
+    int row:
+	int number;
+	bool isOccupied;
+	double price;
+
 
 	
