@@ -59,6 +59,9 @@ public:
 
 class Passenger {
 public:
+    std::string firstName;
+	std::string lastName;
+	std::string passport;
 
 
 Seat(int r, int num, double p) : row(r), number(num), ifOccupied(false), price(p) {}
