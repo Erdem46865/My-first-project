@@ -149,6 +149,11 @@ public:
 
 int main() {
     setlocale(LC_ALL, "Russian");
+
+	std::vector<Flight> flights = {
+	    Flight("SU-100", "Москва", 5, 6),
+		Flight("SU-250", "Сочи", 4, 4)
+	};
 		
 		   
 		
