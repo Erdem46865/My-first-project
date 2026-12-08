@@ -192,6 +192,30 @@ int main() {
 			for (auto& fkight : flights) {
 			    if (flight.getFlightNumber() == fNum) {
 				    flight.displayMap();
+
+					int r, 5;
+					std::cout << "Ряд и место: ";
+					std::cin >> r >> s;
+
+					Passenger p;
+					std::cout << "Имя, фамилия и паспорт: ";
+					std::cin >> p.firstName >> p.lastName >> p.passport;
+
+					if (flight.bookSeat(r, s, p, nextTicketId, globalTickets)) {
+					    nextTicketId++;
+					}
+				}
+			}
+		}
+		else if (choice == 4) {
+		    for (const auto& ticket : globalTickets) {
+			    ticket.printTicket();
+			}
+		}
+	}
+
+	return 0;
+}
 				  
 		
 		   
