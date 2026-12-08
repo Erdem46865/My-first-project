@@ -107,6 +107,9 @@ public:
 		}
 	}
 
+	std::string getFlightNumber() const { return flightNumber; }
+	std::string getDestination() const { return destination; }
+
 	
 		
 
