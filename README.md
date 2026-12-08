@@ -164,6 +164,16 @@ int main() {
 		          << "2. Карта мест\n"
 				  << "3. Забронировать билет\n"
 				  << "4. Купленные билеты\n"
+				  << "5. Выход\n"
+				  << "Выбор: ";
+		std::cin >> choice;
+
+		if (choice == 1) {
+		   for (const auto& flight : flights) {
+		       std::cout << flight.getFlightNumber() << " - " << flight.getDestination() << "\n";
+			}
+		}
+		else if (choice == 2) {
 				  
 		
 		   
