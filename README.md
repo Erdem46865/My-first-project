@@ -134,6 +134,13 @@ public:
 
 		if (seatingChart[r - 1][sNum - 1].getStatus()) {
 		   std::cout << "Место уже забронировано!\n";
+		   return false;
+		}
+
+		seatingChart[r - 1][sNum - 1].book();
+		Ticket newTicket(ticketId, flightNumber, r, sNum, p, seatingChat[r - 1][sNum - 1].getPrice());
+		ticketBase.push_back(newTicket);
+		
 		   
 		
 		
