@@ -154,6 +154,12 @@ int main() {
 	    Flight("SU-100", "Москва", 5, 6),
 		Flight("SU-250", "Сочи", 4, 4)
 	};
+
+	std::vector<Ticket> globalTickets;
+	int nextTicketId = 1001;
+	int choice = 0;
+
+	while (choice != 5) {
 		
 		   
 		
