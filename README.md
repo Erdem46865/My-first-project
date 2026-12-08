@@ -40,26 +40,10 @@ cpp(код)
 #include <iostream>
 #include <vector>
 #include <string>
-#include <fstream>
-#include <limits>
-
-enum class Seatstatus {
-    Free,
-	Booked,
-	Sold
-};
+#include <iomanip>
 
 
-struct Client {
-    std::string name
-#include <iostream>
-#include <string>
-
-using namespace std; 
-
-int main(){
-
-    setlocale(LC_ALL, "Russian");
-
+class Seat {
+private:
 
 	
