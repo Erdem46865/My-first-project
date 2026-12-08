@@ -50,5 +50,10 @@ private:
 	bool isOccupied;
 	double price;
 
+public:
+
+Seat() : row(0), nimber(0), isOccupied(false), price(0.0) {}
+
+
 
 	
