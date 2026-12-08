@@ -65,7 +65,10 @@ public:
 };
 
 class Ticket {
-public:
+private:
+    int ticketId;
+	std::string flightNumber;
+	int row;
 
 
 Seat(int r, int num, double p) : row(r), number(num), ifOccupied(false), price(p) {}
