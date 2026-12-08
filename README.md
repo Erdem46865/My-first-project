@@ -102,6 +102,12 @@ public:
 		 for (int i = 0; i < rowsCount; ++i) {
 		     double currentPrice = (i < 2) ? 5000.0 : 2500.0;
 			 for (int j = 0; j < seatsPerRow; ++j) {
+			     seatingChart[i].push_back(Seat(i + 1, j + 1, currentPrice));
+			}
+		}
+	}
+
+	
 		
 
 
