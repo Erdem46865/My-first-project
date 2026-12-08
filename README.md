@@ -74,10 +74,11 @@ private:
 	double price;
 
 public:
-    Ticket(int id, std::string flight, int r, int sNum
+    Ticket(int id, std::string flight, int r, int sNum, Passenger p, double pr)
+	    : ticketId(id), fkightNumber(flight), row(r), seatNumber(sNum), passenger(p), price(pr) {}
+		
 
 
-Seat(int r, int num, double p) : row(r), number(num), ifOccupied(false), price(p) {}
 
 
 
