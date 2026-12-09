@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="системное бронирование/системное бронирование.vcxproj" Id="a5333be7-3ab3-4837-9c0b-952e57bf63bb" />
+</Solution>
